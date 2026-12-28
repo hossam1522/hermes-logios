@@ -1,0 +1,12 @@
+use_default_settings: true
+general:
+  contact_url: http://searxng.local/
+server:
+  secret_key: "REPLACE_WITH_OUTPUT_OF_openssl_rand_hex_32"
+  limiter: false
+  public_instance: false
+  image_proxy: false
+search:
+  formats:
+    - html
+    - json

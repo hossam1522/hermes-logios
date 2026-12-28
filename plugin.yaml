@@ -1,0 +1,6 @@
+name: logios
+manifest_version: 1
+kind: backend
+provides_web_providers: [logios]
+description: Fully local Chrome-TLS fetching and markdown extraction with trafilatura, Chromium, and markdownify.
+python_dependencies: ["trafilatura>=2,<3", "curl_cffi>=0.7,<1", "markdownify>=0.11,<2"]
