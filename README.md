@@ -74,7 +74,10 @@ hermes config set web.extract_backend logios
 ```
 
 Hermes reloads plugins live; no restart needed in recent versions (otherwise restart the
-gateway). To go back: `hermes config set web.extract_backend ""`.
+gateway). If Hermes offers to install the plugin's declared Python dependencies
+(`hermes pm`), accepting is fine: the plugin imports the three packages from wherever they
+are importable. The side venv above is just the isolated default. To go back:
+`hermes config set web.extract_backend ""`.
 
 ### 3. Try it
 
